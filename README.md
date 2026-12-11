@@ -80,6 +80,6 @@ MIT for the original project code. [Playwright](https://github.com/microsoft/pla
 
 ## Acknowledgements
 
-Created and maintained by Jordi Celaya.
+Created and maintained by icryeasily.
 
 Special thanks to ChatGPT for assisting with software architecture, development, debugging, testing and documentation throughout the early stages of WEBFREEZE.
