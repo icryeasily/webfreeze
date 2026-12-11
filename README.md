@@ -77,3 +77,9 @@ The second command requires Chromium and enables the browser smoke tests. On Win
 ## License and dependencies
 
 MIT for the original project code. [Playwright](https://github.com/microsoft/playwright-python), [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) and [Pillow](https://github.com/python-pillow/Pillow) retain their licenses. Chromium and its components have their own licensing terms. [SingleFile](https://github.com/gildas-lormeau/SingleFile) and [Browsertrix](https://github.com/webrecorder/browsertrix-crawler) are related projects; their source is not bundled. Archived content retains its original rights. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Acknowledgements
+
+Created and maintained by Jordi Celaya.
+
+Special thanks to ChatGPT for assisting with software architecture, development, debugging, testing and documentation throughout the early stages of WEBFREEZE.
